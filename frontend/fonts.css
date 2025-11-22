@@ -1,0 +1,267 @@
+@font-face {
+    font-family: links;
+    src: url('assets/cornery.ttf') format('truetype');
+}
+@font-face {
+    font-family: ofertas;
+    src: url('assets/lucky.ttf') format('truetype')
+}
+#is {
+    font-family: links;
+    color: white;
+    font-size: large;
+
+}
+
+#productos {
+    font-family: links;
+    color: white;
+    font-size: large;
+}
+
+#navbar {
+    background: #d6d6d6;
+
+}
+
+#aerosoles {
+    font-family: links;
+    font-size: x-large;
+}
+
+#marcadores {
+    font-family: links;
+    font-size: x-large;
+}
+
+#accesorios {
+    font-family: links;
+    font-size: x-large;
+}
+
+.custom-bg  {
+    background-color: #d6d6d6;
+    padding-top: 0.25rem;   
+    padding-bottom: 0.25rem;
+}
+
+#btn-ofertas {
+    background-color: #f88a17; 
+    color: white;  
+    font-family: ofertas;
+    font-size: x-large;
+    transition: 0.3s;  
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);   
+    padding: 14px 40px;       
+}
+
+#carouselExampleControls{
+    height: 1000px;
+    width: 1300x;
+    
+    margin: 50px;
+}
+
+#hr-container {
+    background-color: #bcbcbc; /* Fondo claro */
+    border-radius: 10px;
+    padding: 8px;
+    width: 86%;
+    margin: 0 auto;
+}
+
+h5{
+    font-family: links;
+    font-size: x-large;
+    padding-top: 10px;
+    padding-left: 10px;
+    color: #000000;
+}
+
+.btn-custom {
+    background-color: #f88a17; 
+    color: white;  
+    font-family: ofertas;
+    font-size: medium;
+    transition: 0.3s;  
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);   
+    padding: 14px 20px; 
+    margin: 20px;
+
+}
+
+#img-qs{
+    width: 60%;
+    margin: 40px;
+}
+
+#carouselExampleControls {
+    margin-bottom: 0 !important;
+}
+
+#nav_1 {
+    font-family: links;
+}
+
+#titleCart {
+    font-size: x-large;
+    background-color: #f88a17;
+    padding: 20px 0;
+    font-family: ofertas;
+    border-radius: 10px;
+    width: 42%;
+    margin-top: 20px;
+}
+
+#CartText{
+    padding-top: 10px;
+    padding-left: 30px;
+    color: white;
+
+}
+
+#CartDetalle{
+    font-size: xx-large;
+    padding-top: 15px;
+    color: aliceblue;
+    font-family: ofertas;
+
+}
+
+#envioCard {
+    width: 45%;
+    border-radius: 10px;  
+    margin-left: 122px; 
+    margin-bottom: 100px;
+    margin-top: 60px;} 
+
+#headerEnvio {
+    background-color: #bcbcbc;
+    border-radius: 10px 10px 0 0;
+    font-family: links;
+    font-size: x-large;
+    padding: 10px 0;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    
+}
+.btn-gradient {
+    background: linear-gradient(45deg, #ff416c, #ff4b2b); /* Degradado vibrante */
+    color: white;
+    padding: 1rem 2rem; /* Botón grande */
+    font-size: 1.25rem;
+    border: none;
+    border-radius: 50px; /* Bordes redondeados tipo píldora */
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.btn-gradient:hover {
+    transform: translateY(-3px); /* Elevación al pasar el mouse */
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    cursor: pointer;
+}
+
+.btn-gradient:active {
+    transform: translateY(1px); 
+    box-shadow: 0 3px 10px rgba(194, 208, 6, 0.2);
+}
+
+#btnComprar{
+    margin-top: 100px;
+    margin-right: 320px;
+    width: 50%;
+
+}
+#bodyCart {
+  background-image: url('assets/fondo_cart.png'); /* ruta de tu imagen */
+  background-size: 900px;       /* ajusta la imagen para cubrir toda la pantalla */
+  background-position: center;  /* centra la imagen */
+  background-repeat: no-repeat; /* evita que se repita */
+  background-attachment: fixed; /* mantiene la imagen fija al hacer scroll */
+}
+
+#bodylog { 
+    background-image: url('assets/fondo_login.png'); /* tu fondo */
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      font-family: 'Arial', sans-serif; /* puedes usar tu fuente personalizada */
+    }
+ 
+
+    .login-card {
+      background-color: rgba(255, 255, 255, 0.95);
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      max-width: 400px;
+      width: 100%;
+    }
+
+    .btn-login {
+      background: linear-gradient(90deg, #9d9d9d, #303030);
+      color: white;
+      font-weight: bold;
+    }
+
+    .btn-login:hover {
+      opacity: 0.9;
+    }
+
+#aerosoles {
+    font-family: links;
+    font-size: x-large;
+}
+
+ body {
+      background-image: url('assets/tu-imagen.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      font-family: 'Arial', sans-serif;
+    }
+
+#bodyRegister {
+      background-image: url('assets/fondo_login.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      font-family: 'Arial', sans-serif;
+    }
+
+    .register-card {
+      background-color: rgba(255, 255, 255, 0.95);
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      max-width: 500px;
+      width: 100%;
+    }
+
+    .btn-register {
+      background: linear-gradient(90deg, #ff7e5f, #feb47b);
+      color: white;
+      font-weight: bold;
+    }
+
+    .btn-register:hover {
+      opacity: 0.9;
+    }
+
+    .form-control:focus {
+      border-color: #ff7e5f;
+      box-shadow: 0 0 0 0.2rem rgba(255, 126, 95, 0.25);
+    }
+
+#bodylog {
+    background-image: url('assets/fondo_login.png'); /* tu fondo */
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        font-family: 'Arial', sans-serif; /* puedes usar tu fuente personalizada */
+    }

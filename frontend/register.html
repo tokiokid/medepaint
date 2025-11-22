@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registro - MedePaint</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+  />
+
+  <!-- Custom fonts or styles -->
+  <link rel="stylesheet" href="fonts.css" />
+
+
+</head>
+<body id="bodyRegister">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="landpage.html">
+        <img src="assets/logoprueba.png" alt="MedePaint" width="200" />
+      </a>
+      <ul class="navbar-nav ms-auto d-flex flex-row">
+        <li class="nav-item mx-2"><a class="nav-link active" href="#">Inicio</a></li>
+        <li class="nav-item mx-2"><a class="nav-link active" href="#">Nosotros</a></li>
+        <li class="nav-item mx-2"><a class="nav-link active" href="#">Galería Urbana</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Registro Form -->
+  <div class="d-flex justify-content-center align-items-center" style="height: calc(100vh - 80px);">
+    <div class="register-card text-center">
+      <h2 class="mb-4">Crea tu Cuenta</h2>
+
+<form id="form-registro">
+  <div class="mb-3 text-start">
+    <label for="nombre" class="form-label">Nombre Completo</label>
+    <div class="input-group">
+      <span class="input-group-text"><i class="fa-solid fa-user"></i></span>
+      <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+    </div>
+  </div>
+
+  <div class="mb-3 text-start">
+    <label for="correo" class="form-label">Correo Electrónico</label>
+    <div class="input-group">
+      <span class="input-group-text"><i class="fa-solid fa-envelope"></i></span>
+      <input type="email" class="form-control" id="correo" name="correo" placeholder="usuario@ejemplo.com" required>
+    </div>
+  </div>
+
+  <div class="mb-3 text-start">
+    <label for="contraseña" class="form-label">Contraseña</label>
+    <div class="input-group">
+      <span class="input-group-text"><i class="fa-solid fa-lock"></i></span>
+      <input type="password" class="form-control" id="contraseña" name="contraseña" placeholder="••••••••" required>
+    </div>
+  </div>
+
+  <div class="mb-3 text-start">
+    <label for="confirm-password" class="form-label">Confirmar Contraseña</label>
+    <div class="input-group">
+      <span class="input-group-text"><i class="fa-solid fa-lock"></i></span>
+      <input type="password" class="form-control" id="confirm-password" name="confirm_password" placeholder="••••••••" required>
+    </div>
+  </div>
+
+  <button type="submit" class="btn btn-register btn-lg w-100">
+    <i class="fa-solid fa-spray-can me-2"></i>Registrarse
+  </button>
+
+  <p class="mt-3">
+    ¿Ya tienes cuenta? <a href="login.html">Inicia sesión aquí</a>
+  </p>
+</form>
+    </div>
+  </div>
+
+  <!-- Toast de éxito -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index: 9999">
+  <div id="registroToast" class="toast align-items-center text-bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body">
+        ¡Usuario registrado correctamente!
+      </div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+    </div>
+  </div>
+</div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+</body>
+</html>
